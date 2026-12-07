@@ -1,0 +1,11 @@
+# Articles tab
+- [x] Add optional article photo uploads with private moderation and a three-column article grid; verified owner upload, persistence, picture removal, public display, and phone layout.
+- [x] Add direct PDF uploads and an embedded reader; verify owner upload, private pending files, approval, public reading, and mobile layout.
+- [x] Allow signed-in submissions with owner-only approval before public display.
+- [x] Add private submission status and owner review queue.
+- [ ] Verify submission with a separate contributor account (blocker: contributor account session needed); owner approval and public/private PDF visibility verified.
+- [x] Add and verify subject-independent school-level article categories and filters.
+- [x] Add public Articles page and small navigation tab.
+- [x] Add owner-only saved link management and profile editing.
+- [x] Add sign-in, signup and password recovery.
+- [x] Verify public filtering and authenticated article save, edit, persistence, and removal.

@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793553515421,
+      "tag": "0000_article_links_and_owner_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793681301486,
+      "tag": "0001_article_school_levels",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793762044779,
+      "tag": "0002_article_moderation",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1793762959265,
+      "tag": "0003_article_pdf_uploads",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1794102469241,
+      "tag": "0004_article_cover_images",
+      "breakpoints": true
+    }
+  ]
+}
